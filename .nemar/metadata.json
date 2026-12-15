@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS",
+  "description": "Raw EEG recordings from an exploratory randomized controlled trial comparing active and sham repetitive transcranial magnetic stimulation (rTMS) in 20 persons with chronic stroke. EEG was recorded before and after the intervention during voluntary hand movements of the affected and unaffected side, to assess sensorimotor event-related desynchronization and hemispheric lateralization. Data are provided in EDF format with 25 EEG channels and 7 polygraphic channels.",
+  "methods_description": "EEG was acquired at 500 Hz with 25 scalp electrodes referenced to Cz at acquisition, plus 7 polygraphic channels. Each participant was recorded in two sessions (pre and post rTMS) during a voluntary hand movement task, with event markers for movements of the affected and unaffected hand.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Lerín Calvo, Alfredo": {
       "orcid": "0000-0002-7337-8747",
@@ -14,41 +19,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.23639153",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001696",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001696",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "832 MB (41 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".tsv"
-  ],
-  "description": "Raw EEG recordings from an exploratory randomized controlled trial comparing active versus sham repetitive transcranial magnetic stimulation (rTMS) in 20 persons with chronic stroke. EEG was recorded before and after the intervention during voluntary hand movements of the affected and unaffected side, to assess sensorimotor event-related desynchronization and hemispheric lateralization.",
-  "methods_description": "25-channel scalp EEG (hardware-referenced to Cz) plus 7 polygraphic channels were recorded at 500 Hz in EDF format. Each participant was recorded in two sessions (pre and post rTMS) during a voluntary hand movement task, with event markers for movements of the affected and unaffected hand.",
   "keywords": [
     {
       "term": "EEG"
@@ -71,10 +41,37 @@
     },
     {
       "term": "randomized controlled trial"
-    },
-    {
-      "term": "stroke rehabilitation"
     }
   ],
-  "source_hash": "e3fb41587ebd379d9c4433c266af47ee40b8905d1226395bf45031dfda23f0e8"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23639153",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001696",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001696",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "832 MB (41 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv"
+  ],
+  "source_hash": "5b36095f8e1b67350daf0ad9237100339473d456725369bea03ab95b3a4f48c0"
 }
