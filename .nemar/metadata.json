@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS",
-  "description": "Raw EEG recordings from an exploratory randomized controlled trial comparing active and sham repetitive transcranial magnetic stimulation (rTMS) in 20 persons with chronic stroke. EEG was recorded before and after the intervention during voluntary hand movements of the affected and unaffected side, to assess sensorimotor event-related desynchronization and hemispheric lateralization. Data are provided in EDF format with 25 EEG channels and 7 polygraphic channels.",
-  "methods_description": "EEG was acquired at 500 Hz with 25 scalp electrodes referenced to Cz at acquisition, plus 7 polygraphic channels. Each participant was recorded in two sessions (pre and post rTMS) during a voluntary hand movement task, with event markers for movements of the affected and unaffected hand.",
+  "description": "Raw EEG recordings from an exploratory randomized controlled trial comparing active and sham repetitive transcranial magnetic stimulation (rTMS) in persons with chronic stroke. EEG was recorded in 20 participants before and after the intervention during voluntary movements of the affected and unaffected hand. The data support analysis of sensorimotor event-related desynchronization (ERD) and hemispheric lateralization.",
+  "methods_description": "EEG was recorded at 500 Hz with 25 scalp channels referenced to Cz at acquisition, plus 7 polygraphic channels. Participants performed voluntary hand movements on the affected and unaffected side in pre-rTMS and post-rTMS sessions. Data were converted from EDF files, and event markers were kept verbatim in Spanish.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "sensorimotor cortex"
     },
     {
-      "term": "randomized controlled trial"
+      "term": "hemispheric lateralization"
     }
   ],
   "related_identifiers": [
@@ -73,5 +73,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "5b36095f8e1b67350daf0ad9237100339473d456725369bea03ab95b3a4f48c0"
+  "source_hash": "87ac8c68351557128464deb2bdd44fd73fae42141be7bcc344eb390a4a129295"
 }
