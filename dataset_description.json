@@ -1,9 +1,9 @@
 {
-  "Name": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
+  "Name": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Lerín Calvo, Alfredo"
+    "Ler\u00edn Calvo, Alfredo"
   ],
   "License": "CC-BY-4.0",
   "Version": "0.1.0",
