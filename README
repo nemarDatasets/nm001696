@@ -1,0 +1,73 @@
+# Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)
+
+## Overview
+
+Raw EEG recordings from an exploratory Active-vs-Sham repetitive Transcranial Magnetic
+Stimulation (rTMS) randomized controlled trial in persons with chronic stroke.
+Source: https://doi.org/10.5281/zenodo.23639153 (CC-BY-4.0)
+Creator: Lerín Calvo, Alfredo (Centro Superior de Estudios Universitarios La Salle, Spain)
+
+The EEG measures sensorimotor event-related desynchronization (ERD) and hemispheric
+lateralization during voluntary hand movements (affected and unaffected side), recorded
+before (ses-pre) and after (ses-post) the rTMS intervention.
+
+## Contents
+
+- 20 participants (sub-01 through sub-20)
+- 2 sessions each: ses-pre (baseline), ses-post (after rTMS)
+- 1 task: task-movement (voluntary hand movements, affected + unaffected side)
+- Format: EDF
+- Sampling rate: 500 Hz (hardware acquisition rate; Cz hardware reference retained)
+- Channels: 25 EEG (referenced to Cz at acquisition) + 7 polygraphic (1A-1R through 7A-7R)
+- Recording duration: approximately 7.7 hours total
+
+## Channel labels
+
+The 25 scalp EEG channels use acquisition-reference suffixes (e.g. "EEG Fp1-Cz") reflecting
+the hardware reference electrode at Cz. No spatial re-referencing was applied.
+The 7 polygraphic channels (1A-1R through 7A-7R) are additional recording channels
+(likely EMG or auxiliary) labeled as in the clinical EEG system.
+
+## Task and event markers
+
+Event annotations (from EDF and time event.txt files):
+- "Event Start" / "Event End": task block boundaries
+- "Movimiento lado afecto": voluntary movement of the stroke-affected hand
+- "Movimiento lado no afecto": voluntary movement of the unaffected hand
+- "Impedance": impedance measurement event
+- "Start Recording" / "Stop Recording": system recording markers
+
+Note: event strings are kept verbatim in Spanish as they appear in the raw EDF.
+
+## Source files converted
+
+For each subject (ALC1–ALC20) and session (pre/post):
+  ALC<n>_<session>/dataEEG.edf → sub-<nn>/ses-<session>/eeg/sub-<nn>_ses-<session>_task-movement_eeg.edf
+
+Converted: 40 of 40 sessions.
+
+## Files quarantined (not included in this deposit)
+
+The following files from the upstream deposit were not included:
+- Data_Stroke.xlsx: clinical database linking participant codes to treatment group
+  (Active/Sham), clinical scores (FMA, ARAT), and affected hemisphere — excluded as
+  a participant crosswalk linking pseudonymous IDs to clinical data
+- correcciones_eventos.csv: manual EEG event-time correction map — excluded as
+  a participant-level metadata crosswalk
+- scripts.zip: Python and R analysis pipeline scripts — excluded (not EEG data)
+- results.zip: analysis output tables — excluded (derived results, not raw data)
+- figures.zip: manuscript figures — excluded (derived outputs)
+- __MACOSX/ and .DS_Store: macOS metadata artifacts — excluded
+
+## Ethics
+
+No ethics approval statement was found in the Zenodo record (doi:10.5281/zenodo.23639153)
+or its README. This is a clinical randomized controlled trial in persons with chronic
+stroke; ethics approval was presumably obtained but the approving committee or reference
+number was not stated in the deposit. The companion paper has not been indexed as of
+this conversion (2026-12-15). EthicsApprovals is absent in dataset_description.json.
+
+## License
+
+CC-BY-4.0 (Attribution 4.0 International)
+See: https://creativecommons.org/licenses/by/4.0/

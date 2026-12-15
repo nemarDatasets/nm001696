@@ -1,0 +1,33 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+E1/Pg1-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+E2/Pg2-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fp1-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fp2-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+T1-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F7-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F3-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fz-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F4-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F8-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+T2-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG A1-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T3-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG C3-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Cz-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG C4-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T4-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG A2-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T5-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG P3-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Pz-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG P4-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T6-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG O1-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG O2-C4	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+1A-1R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+2A-2R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+3A-3R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+4A-4R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+5A-5R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+6A-6R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+7A-7R	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a

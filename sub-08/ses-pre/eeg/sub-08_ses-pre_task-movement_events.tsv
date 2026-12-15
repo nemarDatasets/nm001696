@@ -1,0 +1,23 @@
+onset	duration	trial_type	value	sample
+0.008	0.0	Start Recording	7	4
+0.008	0.0	Start Recording	7	4
+0.032	0.0	Montage 1) Double Banana	3	16
+0.032	0.0	Montage 1) Double Banana	3	16
+0.052	0.0	Paper Speed 30 mm/sec	6	26
+0.052	0.0	Paper Speed 30 mm/sec	6	26
+33.436	0.0	Event Start	2	16718
+33.436	0.0	Event Start	2	16718
+224.596	0.0	Event End	1	112298
+224.596	0.0	Event End	1	112298
+235.316	0.0	Movimiento lado no afecto	5	117658
+235.316	0.0	Movimiento lado no afecto	5	117658
+300.94	0.0	Movimiento lado no afecto	5	150470
+300.94	0.0	Movimiento lado no afecto	5	150470
+312.998	0.0	Movimiento lado afecto	4	156499
+312.998	0.0	Movimiento lado afecto	4	156499
+376.134	0.0	Movimiento lado afecto	4	188067
+376.134	0.0	Movimiento lado afecto	4	188067
+395.55	0.0	Event Start	2	197775
+395.55	0.0	Event Start	2	197775
+586.904	0.0	Event End	1	293452
+586.904	0.0	Event End	1	293452

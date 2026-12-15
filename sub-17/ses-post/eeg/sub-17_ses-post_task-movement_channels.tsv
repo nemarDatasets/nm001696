@@ -1,0 +1,26 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+E1/Pg1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+E2/Pg2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fp1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fp2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+T1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F7-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F3-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Fz-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F4-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG F8-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+T2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG A1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T3-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG C3-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Cz-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG C4-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T4-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG A2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T5-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG P3-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG Pz-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG P4-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG T6-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG O1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EEG O2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a

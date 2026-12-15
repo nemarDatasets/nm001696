@@ -1,0 +1,17 @@
+{
+  "Name": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Lerín Calvo, Alfredo"
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "0.1.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/23639153",
+      "DOI": "10.5281/zenodo.23639153",
+      "Version": "2"
+    }
+  ]
+}
