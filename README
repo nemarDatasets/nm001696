@@ -17,16 +17,16 @@ before (ses-pre) and after (ses-post) the rTMS intervention.
 - 2 sessions each: ses-pre (baseline), ses-post (after rTMS)
 - 1 task: task-movement (voluntary hand movements, affected + unaffected side)
 - Format: EDF
-- Sampling rate: 500 Hz (hardware acquisition rate; Cz hardware reference retained)
-- Channels: 25 EEG (referenced to Cz at acquisition) + 7 polygraphic (1A-1R through 7A-7R)
+- Sampling rate: 500 Hz in all 40 recordings (hardware acquisition rate; Cz hardware reference retained)
+- Channels: 32 channels in 35 recordings and 25 channels in 5 recordings
 - Recording duration: approximately 7.7 hours total
 
 ## Channel labels
 
-The 25 scalp EEG channels use acquisition-reference suffixes (e.g. "EEG Fp1-Cz") reflecting
+The 32-channel recordings contain 25 scalp EEG channels and 7 polygraphic channels
+(1A-1R through 7A-7R). The 25-channel recordings contain the scalp EEG channels only.
+The scalp EEG channels use acquisition-reference suffixes (e.g. "EEG Fp1-Cz") reflecting
 the hardware reference electrode at Cz. No spatial re-referencing was applied.
-The 7 polygraphic channels (1A-1R through 7A-7R) are additional recording channels
-(likely EMG or auxiliary) labeled as in the clinical EEG system.
 
 ## Task and event markers
 
@@ -61,11 +61,40 @@ The following files from the upstream deposit were not included:
 
 ## Ethics
 
-No ethics approval statement was found in the Zenodo record (doi:10.5281/zenodo.23639153)
-or its README. This is a clinical randomized controlled trial in persons with chronic
-stroke; ethics approval was presumably obtained but the approving committee or reference
-number was not stated in the deposit. The companion paper has not been indexed as of
-this conversion (2026-12-15). EthicsApprovals is absent in dataset_description.json.
+The research adhered to the Declaration of Helsinki, and was approved by the Regional Drug Research Ethics Committee of the Community of Madrid (internal number: A001). All participants provided written informed consent prior to enrollment. See the companion paper: https://doi.org/10.64898/2026.06.15.26355651.
+
+## Directory layout
+
+```text
+LICENSE
+README
+CHANGES
+dataset_description.json
+participants.tsv
+participants.json
+.bidsignore
+.gitattributes
+.gitignore
+.nemar/metadata.json
+sub-01/ ... sub-20/
+  ses-pre/
+    sub-##_ses-pre_scans.tsv
+    eeg/
+      sub-##_ses-pre_task-movement_channels.tsv
+      sub-##_ses-pre_task-movement_eeg.edf
+      sub-##_ses-pre_task-movement_eeg.json
+      sub-##_ses-pre_task-movement_events.json
+      sub-##_ses-pre_task-movement_events.tsv
+  ses-post/
+    sub-##_ses-post_scans.tsv
+    eeg/
+      sub-##_ses-post_task-movement_channels.tsv
+      sub-##_ses-post_task-movement_eeg.edf
+      sub-##_ses-post_task-movement_eeg.json
+      sub-##_ses-post_task-movement_events.json
+      sub-##_ses-post_task-movement_events.tsv
+```
+
 
 ## License
 

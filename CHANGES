@@ -1,4 +1,11 @@
-0.1.0 2026-12-15
+0.1.1	2026-12-20
+  - Replaced the abridged LICENSE with the official NEMAR CC-BY-4.0 license text
+  - Added the verified Madrid ethics approval and informed-consent statement
+  - Added Zenodo and companion-paper references to dataset_description.json
+  - Corrected SourceDatasets version to Zenodo record version 1 and bumped dataset version to 0.1.1
+  - Documented the observed 500 Hz rate and 32-channel (35 recordings) versus 25-channel (5 recordings) distribution
+  - Added an accurate repository directory layout and updated the README ethics section
+0.1.0	2026-12-15
   - Initial BIDS conversion from zenodo:23639153 (doi:10.5281/zenodo.23639153)
   - 40 EDF sessions converted for 20 subjects
   - Data_Stroke.xlsx, correcciones_eventos.csv, scripts.zip, results.zip,
