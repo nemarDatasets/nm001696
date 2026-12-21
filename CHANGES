@@ -1,3 +1,7 @@
+0.1.3	2026-12-21
+  - Standardized the value-to-trial_type event mapping and documented all event levels
+  - Added the neuralreport QC artifacts and removed scheduler-specific summary fields
+  - Renamed README to README.md and updated dataset contents and layout documentation
 0.1.2	2026-12-21
   - Aligned the dataset title with the upstream Zenodo 23639153 title
 0.1.1	2026-12-20

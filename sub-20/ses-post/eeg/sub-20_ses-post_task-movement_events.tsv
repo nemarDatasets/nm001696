@@ -1,6 +1,6 @@
 onset	duration	trial_type	value	sample
-3.226	0.0	Stop Recording	9	1613
-3.226	0.0	Stop Recording	9	1613
+3.226	0.0	Stop Recording	11	1613
+3.226	0.0	Stop Recording	11	1613
 8.662	7.7887325	Impedance	5	4331
 8.662	0.0	Impedance	5	4331
 18.11	0.0	Impedance	5	9055
@@ -15,30 +15,30 @@ onset	duration	trial_type	value	sample
 47.942	0.0	Continuity Off	1	23971
 48.512	0.0	Impedance	5	24256
 48.512	9.2180537	Impedance	5	24256
-64.228	0.0	Start Recording	8	32114
-64.228	0.0	Start Recording	8	32114
-70.588	0.0	Stop Recording	9	35294
-70.588	0.0	Stop Recording	9	35294
+64.228	0.0	Start Recording	10	32114
+64.228	0.0	Start Recording	10	32114
+70.588	0.0	Stop Recording	11	35294
+70.588	0.0	Stop Recording	11	35294
 70.986	275.2380176	Impedance	5	35493
 70.986	0.0	Impedance	5	35493
-346.344	0.0	Start Recording	8	173172
-346.344	0.0	Start Recording	8	173172
-359.41	0.0	Stop Recording	9	179705
-359.41	0.0	Stop Recording	9	179705
-372.288	0.0	Start Recording	8	186144
-372.288	0.0	Start Recording	8	186144
+346.344	0.0	Start Recording	10	173172
+346.344	0.0	Start Recording	10	173172
+359.41	0.0	Stop Recording	11	179705
+359.41	0.0	Stop Recording	11	179705
+372.288	0.0	Start Recording	10	186144
+372.288	0.0	Start Recording	10	186144
 379.26	0.0	Event Start	4	189630
 379.26	0.0	Event Start	4	189630
 579.49	0.0	Event End	3	289745
 579.49	0.0	Event End	3	289745
-593.606	0.0	Movimiento lado no afecto	7	296803
-593.606	0.0	Movimiento lado no afecto	7	296803
-661.826	0.0	Movimiento lado no afecto	7	330913
-661.826	0.0	Movimiento lado no afecto	7	330913
-674.374	0.0	Movimiento lado afecto	6	337187
-674.374	0.0	Movimiento lado afecto	6	337187
-740.116	0.0	Movimiento lado afecto	6	370058
-740.116	0.0	Movimiento lado afecto	6	370058
+593.606	0.0	Movimiento lado no afecto	8	296803
+593.606	0.0	Movimiento lado no afecto	8	296803
+661.826	0.0	Movimiento lado no afecto	8	330913
+661.826	0.0	Movimiento lado no afecto	8	330913
+674.374	0.0	Movimiento lado afecto	7	337187
+674.374	0.0	Movimiento lado afecto	7	337187
+740.116	0.0	Movimiento lado afecto	7	370058
+740.116	0.0	Movimiento lado afecto	7	370058
 753.846	0.0	Event Start	4	376923
 753.846	0.0	Event Start	4	376923
 950.594	0.0	Event End	3	475297

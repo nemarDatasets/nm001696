@@ -1,25 +1,25 @@
 onset	duration	trial_type	value	sample
-0.006	0.0	Movimiento lado no afecto	5	3
-0.006	0.0	Movimiento lado no afecto	5	3
-4.104	0.0	Stop Recording	7	2052
-4.104	0.0	Stop Recording	7	2052
-12.4	0.0	Impedance	3	6200
-12.4	505.6523889	Impedance	3	6200
-525.252	0.0	Start Recording	6	262626
-525.252	0.0	Start Recording	6	262626
-555.802	0.0	Event Start	2	277901
-555.802	0.0	Event Start	2	277901
-870.142	0.0	Event End	1	435071
-870.142	0.0	Event End	1	435071
-905.136	0.0	Movimiento lado no afecto	5	452568
-905.136	0.0	Movimiento lado no afecto	5	452568
-984.836	0.0	Movimiento lado no afecto	5	492418
-984.836	0.0	Movimiento lado no afecto	5	492418
-1018.002	0.0	Movimiento lado afecto	4	509001
-1018.002	0.0	Movimiento lado afecto	4	509001
-1091.762	0.0	Movimiento lado afecto	4	545881
-1091.762	0.0	Movimiento lado afecto	4	545881
-1107.76	0.0	Event Start	2	553880
-1107.76	0.0	Event Start	2	553880
-1302.958	0.0	Event End	1	651479
-1302.958	0.0	Event End	1	651479
+0.006	0.0	Movimiento lado no afecto	8	3
+0.006	0.0	Movimiento lado no afecto	8	3
+4.104	0.0	Stop Recording	11	2052
+4.104	0.0	Stop Recording	11	2052
+12.4	0.0	Impedance	5	6200
+12.4	505.6523889	Impedance	5	6200
+525.252	0.0	Start Recording	10	262626
+525.252	0.0	Start Recording	10	262626
+555.802	0.0	Event Start	4	277901
+555.802	0.0	Event Start	4	277901
+870.142	0.0	Event End	3	435071
+870.142	0.0	Event End	3	435071
+905.136	0.0	Movimiento lado no afecto	8	452568
+905.136	0.0	Movimiento lado no afecto	8	452568
+984.836	0.0	Movimiento lado no afecto	8	492418
+984.836	0.0	Movimiento lado no afecto	8	492418
+1018.002	0.0	Movimiento lado afecto	7	509001
+1018.002	0.0	Movimiento lado afecto	7	509001
+1091.762	0.0	Movimiento lado afecto	7	545881
+1091.762	0.0	Movimiento lado afecto	7	545881
+1107.76	0.0	Event Start	4	553880
+1107.76	0.0	Event Start	4	553880
+1302.958	0.0	Event End	3	651479
+1302.958	0.0	Event End	3	651479

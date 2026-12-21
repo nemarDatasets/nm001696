@@ -1,31 +1,31 @@
 onset	duration	trial_type	value	sample
-0.0	0.0	Start Recording	8	0
-0.0	0.0	Start Recording	8	0
-0.018	0.0	Montage 1) Double Banana	4	9
-0.018	0.0	Montage 1) Double Banana	4	9
-0.044	0.0	Paper Speed 30 mm/sec	7	22
-0.044	0.0	Paper Speed 30 mm/sec	7	22
-3.616	0.0	Stop Recording	9	1808
-3.616	0.0	Stop Recording	9	1808
-10.46	238.1507778	Impedance	3	5230
-10.46	0.0	Impedance	3	5230
-271.098	0.0	Start Recording	8	135549
-271.098	0.0	Start Recording	8	135549
-275.304	0.0	Event Start	2	137652
-275.304	0.0	Event Start	2	137652
-311.436	0.0	Event End	1	155718
-311.436	0.0	Event End	1	155718
-314.91	0.0	Movimiento lado no afecto	6	157455
-314.91	0.0	Movimiento lado no afecto	6	157455
-318.488	0.0	Event End	1	159244
-318.488	0.0	Event End	1	159244
-328.056	0.0	Movimiento lado no afecto	6	164028
-328.056	0.0	Movimiento lado no afecto	6	164028
-349.34	0.0	Movimiento lado afecto	5	174670
-349.34	0.0	Movimiento lado afecto	5	174670
-367.824	0.0	Movimiento lado afecto	5	183912
-367.824	0.0	Movimiento lado afecto	5	183912
-368.99	0.0	Event Start	2	184495
-368.99	0.0	Event Start	2	184495
-370.616	0.0	Event End	1	185308
-370.616	0.0	Event End	1	185308
+0.0	0.0	Start Recording	10	0
+0.0	0.0	Start Recording	10	0
+0.018	0.0	Montage 1) Double Banana	6	9
+0.018	0.0	Montage 1) Double Banana	6	9
+0.044	0.0	Paper Speed 30 mm/sec	9	22
+0.044	0.0	Paper Speed 30 mm/sec	9	22
+3.616	0.0	Stop Recording	11	1808
+3.616	0.0	Stop Recording	11	1808
+10.46	238.1507778	Impedance	5	5230
+10.46	0.0	Impedance	5	5230
+271.098	0.0	Start Recording	10	135549
+271.098	0.0	Start Recording	10	135549
+275.304	0.0	Event Start	4	137652
+275.304	0.0	Event Start	4	137652
+311.436	0.0	Event End	3	155718
+311.436	0.0	Event End	3	155718
+314.91	0.0	Movimiento lado no afecto	8	157455
+314.91	0.0	Movimiento lado no afecto	8	157455
+318.488	0.0	Event End	3	159244
+318.488	0.0	Event End	3	159244
+328.056	0.0	Movimiento lado no afecto	8	164028
+328.056	0.0	Movimiento lado no afecto	8	164028
+349.34	0.0	Movimiento lado afecto	7	174670
+349.34	0.0	Movimiento lado afecto	7	174670
+367.824	0.0	Movimiento lado afecto	7	183912
+367.824	0.0	Movimiento lado afecto	7	183912
+368.99	0.0	Event Start	4	184495
+368.99	0.0	Event Start	4	184495
+370.616	0.0	Event End	3	185308
+370.616	0.0	Event End	3	185308

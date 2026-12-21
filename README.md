@@ -13,29 +13,41 @@ before (ses-pre) and after (ses-post) the rTMS intervention.
 
 ## Contents
 
-- 20 participants (sub-01 through sub-20)
-- 2 sessions each: ses-pre (baseline), ses-post (after rTMS)
+- 20 subjects (sub-01 through sub-20)
+- 2 sessions per subject: ses-pre (baseline), ses-post (after rTMS); 40 sessions and 40 EDF recordings total
 - 1 task: task-movement (voluntary hand movements, affected + unaffected side)
 - Format: EDF
 - Sampling rate: 500 Hz in all 40 recordings (hardware acquisition rate; Cz hardware reference retained)
 - Channels: 32 channels in 35 recordings and 25 channels in 5 recordings
-- Recording duration: approximately 7.7 hours total
+- Recording duration: 7.6533 hours total
 
 ## Channel labels
 
 The 32-channel recordings contain 25 scalp EEG channels and 7 polygraphic channels
 (1A-1R through 7A-7R). The 25-channel recordings contain the scalp EEG channels only.
+All 32 or 25 channels carry type EEG in each *_channels.tsv file, and the
+corresponding *_eeg.json declares the same count in EEGChannelCount.
 The scalp EEG channels use acquisition-reference suffixes (e.g. "EEG Fp1-Cz") reflecting
 the hardware reference electrode at Cz. No spatial re-referencing was applied.
 
 ## Task and event markers
 
-Event annotations (from EDF and time event.txt files):
-- "Event Start" / "Event End": task block boundaries
-- "Movimiento lado afecto": voluntary movement of the stroke-affected hand
-- "Movimiento lado no afecto": voluntary movement of the unaffected hand
-- "Impedance": impedance measurement event
-- "Start Recording" / "Stop Recording": system recording markers
+The standardized event markers are:
+
+- 1 — Continuity Off
+- 2 — Continuity On
+- 3 — Event End
+- 4 — Event Start
+- 5 — Impedance
+- 6 — Montage 1) Double Banana
+- 7 — Movimiento lado afecto
+- 8 — Movimiento lado no afecto
+- 9 — Paper Speed 30 mm/sec
+- 10 — Start Recording
+- 11 — Stop Recording
+
+All 40 EDF+ headers and TAL annotations were audited and contain zero personal
+identifiers; they contain only clinical neurophysiology and movement markers.
 
 Note: event strings are kept verbatim in Spanish as they appear in the raw EDF.
 
@@ -67,7 +79,7 @@ The research adhered to the Declaration of Helsinki, and was approved by the Reg
 
 ```text
 LICENSE
-README
+README.md
 CHANGES
 dataset_description.json
 participants.tsv
@@ -93,6 +105,11 @@ sub-01/ ... sub-20/
       sub-##_ses-post_task-movement_eeg.json
       sub-##_ses-post_task-movement_events.json
       sub-##_ses-post_task-movement_events.tsv
+derivatives/neuralreport/
+  README.md
+  dataset_description.json
+  report.html
+  summary.json
 ```
 
 
