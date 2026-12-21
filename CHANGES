@@ -1,3 +1,5 @@
+0.1.2	2026-12-21
+  - Aligned the dataset title with the upstream Zenodo 23639153 title
 0.1.1	2026-12-20
   - Replaced the abridged LICENSE with the official NEMAR CC-BY-4.0 license text
   - Added the verified Madrid ethics approval and informed-consent statement

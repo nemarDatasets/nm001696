@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS",
+  "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
   "description": "Raw EEG recordings from 20 persons with chronic stroke who took part in an exploratory randomized, Active-versus-Sham repetitive transcranial magnetic stimulation (rTMS) trial targeting primary somatosensory cortex. EEG was recorded during voluntary movements of the affected and unaffected hand, before and after the intervention, to measure sensorimotor event-related desynchronization and hemispheric lateralization. The dataset is organized in BIDS with EDF files, event annotations and two sessions per participant.",
   "methods_description": "EEG was recorded at 500 Hz in EDF format with a Cz hardware reference. Of the 40 recordings (20 participants x 2 sessions), 35 contain 32 channels (25 scalp EEG channels plus 7 polygraphic channels) and 5 contain 25 scalp EEG channels only. Each participant was recorded in a pre-rTMS and a post-rTMS session while performing voluntary hand movements on the affected and unaffected side. Events were annotated as movement and block markers.",
   "license": "CC-BY-4.0",
