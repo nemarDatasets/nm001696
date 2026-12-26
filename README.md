@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001696-blue)](https://doi.org/10.82901/nemar.nm001696)
+
 # Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)
 
 This BIDS dataset contains all 40 raw EEG recordings from the active versus sham rTMS trial in 20 people with chronic stroke. The authors' scripts, clinical workbook, manual timing corrections, results and figures remain at Zenodo. The derivative in this repository is a NeuralReport quality report.
