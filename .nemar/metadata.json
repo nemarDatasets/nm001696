@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
-  "description": "Raw EEG recordings from a randomized, sham-controlled trial of repetitive transcranial magnetic stimulation (rTMS) over primary somatosensory cortex in 20 people with chronic stroke. Each participant has a baseline and a post-intervention recording (40 EDF+ files in total, 500 Hz, 25 or 32 channels) acquired during voluntary movements of the affected and unaffected hands. The dataset includes event tables, channel quality annotations and a signal quality report. Analysis scripts and clinical data remain in the source Zenodo record.",
-  "methods_description": "EEG was recorded at 500 Hz in EDF+ format with 25 EEG-classified channels, referenced to Cz, plus up to seven auxiliary polygraphic channels. Each participant was recorded before and after active or sham rTMS while performing voluntary hand movements. Event annotations mark baseline and movement blocks for the affected and unaffected hands.",
+  "description": "Raw EEG recordings from a randomized, sham-controlled trial of repetitive transcranial magnetic stimulation (rTMS) over primary somatosensory cortex (S1) in 20 people with chronic stroke. Each participant has a baseline and a post-intervention session, with 40 EDF+ recordings during voluntary movements of the affected and unaffected hands. The dataset includes event annotations, channel quality information and notes on manual timing corrections used in the original analysis.",
+  "methods_description": "EEG was recorded at 500 Hz with 25 to 32 channels per recording during voluntary movement of the affected and unaffected hands. Each participant was recorded before (ses-pre) and after (ses-post) active or sham rTMS. Cz served as the acquisition reference. Some recordings also include seven auxiliary polygraphic channels, which are labeled MISC. Events come from EDF+ annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,25 +24,23 @@
       "term": "EEG"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
-    },
-    {
       "term": "Stroke",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Somatosensory Cortex",
+      "term": "Transcranial Magnetic Stimulation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "rTMS"
+    },
+    {
+      "term": "primary somatosensory cortex"
     },
     {
       "term": "upper limb motor function"
-    },
-    {
-      "term": "sham-controlled trial"
     }
   ],
   "related_identifiers": [
@@ -73,7 +71,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.41 GB (122 files)"
+    "832 MB (41 files)"
   ],
   "formats": [
     ".edf",
@@ -83,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "97a65cf76c65af4b311d6af9294506ed86c4f1c5c739ab6dcc3c15265981fc08"
+  "source_hash": "570a3a91ddf5dacd08f4f5dc1a31b91d44c345f22e2bed88ccf7adbd176ca958"
 }
