@@ -1,45 +1,45 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event.",
-        "Levels": {
-            "1": "Continuity Off",
-            "2": "Continuity On",
-            "3": "Event End",
-            "4": "Event Start",
-            "5": "Impedance",
-            "6": "Montage 1) Double Banana",
-            "7": "Movimiento lado afecto",
-            "8": "Movimiento lado no afecto",
-            "9": "Paper Speed 30 mm/sec",
-            "10": "Start Recording",
-            "11": "Stop Recording"
-        }
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event.",
-        "Levels": {
-            "Continuity Off": "1",
-            "Continuity On": "2",
-            "Event End": "3",
-            "Event Start": "4",
-            "Impedance": "5",
-            "Montage 1) Double Banana": "6",
-            "Movimiento lado afecto": "7",
-            "Movimiento lado no afecto": "8",
-            "Paper Speed 30 mm/sec": "9",
-            "Start Recording": "10",
-            "Stop Recording": "11"
-        }
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "Levels": {
+      "1": "Continuity Off",
+      "2": "Continuity On",
+      "3": "Event End",
+      "4": "Event Start",
+      "5": "Impedance",
+      "6": "Montage 1) Double Banana",
+      "7": "Movimiento lado afecto",
+      "8": "Movimiento lado no afecto",
+      "9": "Paper Speed 30 mm/sec",
+      "10": "Start Recording",
+      "11": "Stop Recording"
     }
+  },
+  "trial_type": {
+    "Description": "The type, category, or name of the event.",
+    "Levels": {
+      "Continuity Off": "EDF annotation: Continuity Off",
+      "Continuity On": "EDF annotation: Continuity On",
+      "Event End": "EDF annotation: Event End",
+      "Event Start": "EDF annotation: Event Start",
+      "Impedance": "EDF annotation: Impedance",
+      "Montage 1) Double Banana": "EDF annotation: Montage 1) Double Banana",
+      "Movimiento lado afecto": "Affected-hand movement marker",
+      "Movimiento lado no afecto": "Unaffected-hand movement marker",
+      "Paper Speed 30 mm/sec": "EDF annotation: Paper Speed 30 mm/sec",
+      "Start Recording": "EDF annotation: Start Recording",
+      "Stop Recording": "EDF annotation: Stop Recording"
+    }
+  }
 }

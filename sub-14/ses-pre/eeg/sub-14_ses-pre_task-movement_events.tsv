@@ -1,29 +1,15 @@
 onset	duration	trial_type	value	sample
-0.004	0.0	Start Recording	10	2
-0.004	0.0	Start Recording	10	2
-0.02	0.0	Montage 1) Double Banana	6	10
-0.02	0.0	Montage 1) Double Banana	6	10
-0.042	0.0	Paper Speed 30 mm/sec	9	21
-0.042	0.0	Paper Speed 30 mm/sec	9	21
-25.44	0.0	Event Start	4	12720
-25.44	0.0	Event Start	4	12720
-241.186	0.0	Event End	3	120593
-241.186	0.0	Event End	3	120593
-264.672	0.0	Movimiento lado no afecto	8	132336
-264.672	0.0	Movimiento lado no afecto	8	132336
-267.95	0.0	Movimiento lado no afecto	8	133975
-267.95	0.0	Movimiento lado no afecto	8	133975
-334.388	0.0	Movimiento lado no afecto	8	167194
-334.388	0.0	Movimiento lado no afecto	8	167194
-337.584	0.0	Movimiento lado no afecto	8	168792
-337.584	0.0	Movimiento lado no afecto	8	168792
-347.844	0.0	Movimiento lado afecto	7	173922
-347.844	0.0	Movimiento lado afecto	7	173922
-418.762	0.0	Movimiento lado afecto	7	209381
-418.762	0.0	Movimiento lado afecto	7	209381
-427.652	0.0	Event Start	4	213826
-427.652	0.0	Event Start	4	213826
-622.802	0.0	Event End	3	311401
-622.802	0.0	Event End	3	311401
-627.522	0.0	Event End	3	313761
-627.522	0.0	Event End	3	313761
+0.003152	0.0	Start Recording	10	2
+0.020764	0.0	Montage 1) Double Banana	6	10
+0.042525	0.0	Paper Speed 30 mm/sec	9	21
+25.440088	0.0	Event Start	4	12720
+241.186088	0.0	Event End	3	120593
+264.672088	0.0	Movimiento lado no afecto	8	132336
+267.950088	0.0	Movimiento lado no afecto	8	133975
+334.388088	0.0	Movimiento lado no afecto	8	167194
+337.584088	0.0	Movimiento lado no afecto	8	168792
+347.844088	0.0	Movimiento lado afecto	7	173922
+418.762088	0.0	Movimiento lado afecto	7	209381
+427.652088	0.0	Event Start	4	213826
+622.802088	0.0	Event End	3	311401
+627.522088	0.0	Event End	3	313761

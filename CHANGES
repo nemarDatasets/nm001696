@@ -1,3 +1,8 @@
+1.0.0	2026-12-26
+  - Documented signal quality, auxiliary-channel checks and corrected block boundaries for six recordings.
+  - Aligned channel counts and references with each EDF and rebuilt the event tables from the original annotations.
+  - Removed source-code mappings from participant documentation and restored the exact ethics quotation.
+  - Pinned the second Zenodo release (10.5281/zenodo.23639153) and regenerated NeuralReport.
 0.1.4	2026-12-26
   - Retyped the 7 polygraphic channels (1A-1R through 7A-7R) from EEG to MISC and marked status=bad across the 35/40 *_channels.tsv files containing them (UID=228462)
   - Added README.md disclosures for sub-01 ses-pre (~87% flat), sub-16 ses-pre (~79% rail swings), the 7 polygraphic channels, and the 6 corrected event times on Zenodo 23639153

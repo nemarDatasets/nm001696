@@ -3,19 +3,19 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Ler\u00edn Calvo, Alfredo"
+    "Lerín Calvo, Alfredo"
   ],
   "License": "CC-BY-4.0",
-  "Version": "0.1.4",
+  "Version": "1.0.0",
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/23639153",
       "DOI": "10.5281/zenodo.23639153",
-      "Version": "1"
+      "Version": "2"
     }
   ],
   "EthicsApprovals": [
-    "The research adhered to the Declaration of Helsinki, and was approved by the Regional Drug Research Ethics Committee of the Community of Madrid (internal number: A001). All participants provided written informed consent prior to enrollment."
+    "The research adhered to the Declaration of Helsinki (17), and was approved by the “Regional Drug Research Ethics Committee of the Community of Madrid” (internal number: A001). All participants provided written informed consent prior to enrollment."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.23639153",

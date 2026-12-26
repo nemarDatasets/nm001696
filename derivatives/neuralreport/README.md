@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Data set and scripts for E
 - **Total Recording Duration**: 7.6533 hours
 - **Sampling Frequencies (Hz)**: 500.0
 - **Channel Counts**: {'min': 25, 'max': 32, 'median': 32.0, 'unique': [25, 32]}
-- **Bad Channel Fraction**: 0.0321
+- **Bad Channel Fraction**: 0.2289

@@ -1,17 +1,9 @@
 onset	duration	trial_type	value	sample
-5.982	0.0	Event Start	4	2991
-5.982	0.0	Event Start	4	2991
-194.896	0.0	Event End	3	97448
-194.896	0.0	Event End	3	97448
-212.96	0.0	Movimiento lado no afecto	8	106480
-212.96	0.0	Movimiento lado no afecto	8	106480
-274.4	0.0	Movimiento lado no afecto	8	137200
-274.4	0.0	Movimiento lado no afecto	8	137200
-298.882	0.0	Movimiento lado afecto	7	149441
-298.882	0.0	Movimiento lado afecto	7	149441
-353.788	0.0	Movimiento lado afecto	7	176894
-353.788	0.0	Movimiento lado afecto	7	176894
-370.26	0.0	Event Start	4	185130
-370.26	0.0	Event Start	4	185130
-559.386	0.0	Event End	3	279693
-559.386	0.0	Event End	3	279693
+5.981519	0.0	Event Start	4	2991
+194.895519	0.0	Event End	3	97448
+212.959519	0.0	Movimiento lado no afecto	8	106480
+274.399519	0.0	Movimiento lado no afecto	8	137200
+298.881519	0.0	Movimiento lado afecto	7	149441
+353.787519	0.0	Movimiento lado afecto	7	176894
+370.259519	0.0	Event Start	4	185130
+559.385519	0.0	Event End	3	279693

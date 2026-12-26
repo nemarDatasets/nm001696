@@ -24,10 +24,10 @@ EEG P4-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 EEG T6-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 EEG O1-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
 EEG O2-Cz	EEG	µV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
-1A-1R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-2A-2R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-3A-3R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-4A-4R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-5A-5R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-6A-6R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
-7A-7R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	mostly mains hum / no usable neural signal
+1A-1R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+2A-2R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+3A-3R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+4A-4R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+5A-5R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+6A-6R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum
+7A-7R	MISC	µV	0.0	250.0	Polygraphic channel	500.0	bad	Dominant 50 Hz peak in median one-second spectrum

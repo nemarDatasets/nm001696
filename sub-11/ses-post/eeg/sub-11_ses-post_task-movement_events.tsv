@@ -1,19 +1,10 @@
 onset	duration	trial_type	value	sample
-0.018	0.0	Paper Speed 30 mm/sec	9	9
-0.018	0.0	Paper Speed 30 mm/sec	9	9
-17.624	0.0	Event Start	4	8812
-17.624	0.0	Event Start	4	8812
-209.514	0.0	Event End	3	104757
-209.514	0.0	Event End	3	104757
-222.562	0.0	Movimiento lado no afecto	8	111281
-222.562	0.0	Movimiento lado no afecto	8	111281
-291.084	0.0	Movimiento lado no afecto	8	145542
-291.084	0.0	Movimiento lado no afecto	8	145542
-301.906	0.0	Movimiento lado afecto	7	150953
-301.906	0.0	Movimiento lado afecto	7	150953
-379.468	0.0	Movimiento lado afecto	7	189734
-379.468	0.0	Movimiento lado afecto	7	189734
-394.7	0.0	Event Start	4	197350
-394.7	0.0	Event Start	4	197350
-580.792	0.0	Event End	3	290396
-580.792	0.0	Event End	3	290396
+0.017111	0.0	Paper Speed 30 mm/sec	9	9
+17.624708	0.0	Event Start	4	8812
+209.514708	0.0	Event End	3	104757
+222.562708	0.0	Movimiento lado no afecto	8	111281
+291.084708	0.0	Movimiento lado no afecto	8	145542
+301.906708	0.0	Movimiento lado afecto	7	150953
+379.468708	0.0	Movimiento lado afecto	7	189734
+394.700708	0.0	Event Start	4	197350
+580.792708	0.0	Event End	3	290396
