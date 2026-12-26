@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
-  "description": "Raw EEG recordings from an exploratory randomized, sham-controlled trial of repetitive transcranial magnetic stimulation (rTMS) over primary somatosensory cortex in 20 persons with chronic stroke. EEG was recorded during voluntary movements of the affected and unaffected hand before and after the intervention, to assess sensorimotor event-related desynchronization and hemispheric lateralization. The dataset is distributed in BIDS format with EDF recordings and event markers.",
-  "methods_description": "32-channel (35 recordings) or 25-channel (5 recordings) EEG was acquired at 500 Hz with a Cz hardware reference during a voluntary hand movement task. Each participant was recorded in two sessions, before (ses-pre) and after (ses-post) the rTMS intervention. Seven polygraphic channels in the 32-channel recordings were retyped as MISC and marked bad.",
+  "description": "Raw EEG recordings from an exploratory randomized, sham-controlled repetitive transcranial magnetic stimulation (rTMS) trial over primary somatosensory cortex in 20 persons with chronic stroke. EEG was recorded during voluntary movements of the affected and unaffected hand before and after the intervention, to measure sensorimotor event-related desynchronization and hemispheric lateralization. The dataset is organized in BIDS format with EDF recordings and event markers.",
+  "methods_description": "32-channel (25 scalp EEG plus 7 polygraphic) or 25-channel EEG was recorded at 500 Hz with a Cz hardware reference during voluntary hand movements. Each participant was recorded in a pre-rTMS and a post-rTMS session. Events mark movements of the affected and unaffected side.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,25 +24,23 @@
       "term": "EEG"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
-    },
-    {
       "term": "Stroke",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Somatosensory Cortex",
+      "term": "Transcranial Magnetic Stimulation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
       "term": "event-related desynchronization"
     },
     {
-      "term": "upper limb function"
+      "term": "somatosensory cortex"
+    },
+    {
+      "term": "upper limb motor function"
     }
   ],
   "related_identifiers": [
@@ -64,7 +62,7 @@
     {
       "identifier": "10.64898/2026.06.15.26355651",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -83,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a8a0324900b99ea82ca6b91f596ecb54d1b2ce7f3b9b5c03bea2c431f8bfe36d"
+  "source_hash": "060a002c9609937e9ccb399be3cc45a1094f33f64d1b8bad668b067b706783f6"
 }
