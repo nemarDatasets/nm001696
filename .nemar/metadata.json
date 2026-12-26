@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set and scripts for EEG pre-processing and statistical analysis in rTMS S1 PwS (EEG)",
-  "description": "Raw EEG recordings from an exploratory randomized, sham-controlled trial of repetitive transcranial magnetic stimulation (rTMS) over primary somatosensory cortex in 20 persons with chronic stroke. EEG was recorded during voluntary hand movements of the affected and unaffected sides, before and after the intervention, to assess sensorimotor event-related desynchronization and hemispheric lateralization. The dataset is a BIDS conversion of the EDF recordings from the upstream Zenodo deposit.",
-  "methods_description": "EEG was recorded in EDF format at 500 Hz with a Cz hardware reference. Recordings had 25 scalp EEG channels, plus 7 polygraphic channels in 35 of 40 recordings. Each of 20 participants was recorded in two sessions, before and after the rTMS intervention, during voluntary movements of the affected and unaffected hand. Event markers are retained verbatim from the raw EDF annotations.",
+  "description": "Raw EEG recordings from an exploratory randomized, sham-controlled trial of repetitive transcranial magnetic stimulation (rTMS) over primary somatosensory cortex in 20 persons with chronic stroke. EEG was recorded before and after the intervention during voluntary hand movements of the affected and unaffected side, to assess sensorimotor event-related desynchronization and hemispheric lateralization. The dataset is organized in BIDS with EDF recordings, channel and event annotations, and notes on known signal issues.",
+  "methods_description": "EEG was recorded at 500 Hz with a hardware reference at Cz, using 25 scalp channels plus 7 polygraphic channels in most recordings. Each participant was recorded in two sessions (pre- and post-rTMS) during a voluntary hand movement task, with events marking movement of the affected and unaffected side. Recordings are stored in EDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "438b233b7c076b6c5666c2d0638c69a2f6e39724a77fe8e13e76730391a9ccbf"
+  "source_hash": "50d00fb0f99a0b1d38d7f2a469c8eab141404f6f0329000e310ebcf1e49400f1"
 }
