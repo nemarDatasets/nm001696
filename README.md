@@ -117,3 +117,12 @@ derivatives/neuralreport/
 
 CC-BY-4.0 (Attribution 4.0 International)
 See: https://creativecommons.org/licenses/by/4.0/
+
+## Known Source Signal Issues and Event Timing Notes
+
+All recordings match the upstream source deposit (Zenodo record 23639153) without altering the binary signal data:
+
+1. **`sub-01` `ses-pre`:** The recording is flat in approximately 87% of its 1-second windows at the source.
+2. **`sub-16` `ses-pre`:** Many channels swing between the amplifier limits (rails) up to approximately 79% of the time at the source.
+3. **Polygraphic channels (`1A-1R` through `7A-7R`):** In all 40 recordings, these seven polygraphic channels were previously typed as `EEG` and marked `good`. They hold mostly mains hum / no usable neural signal in inspected files and have been retyped to `MISC` (`description="Polygraphic channel"`) and marked `status="bad"` (`status_description="mostly mains hum / no usable neural signal"`) in every `*_channels.tsv` file.
+4. **Corrected event times (6 events):** The upstream Zenodo deposit (`https://zenodo.org/records/23639153`) includes a supplementary correction file noting corrected times for six events compared to the recorded timestamps; the original file is excluded from the BIDS root and researchers analyzing exact event onsets should consult that correction file in the upstream Zenodo record.
