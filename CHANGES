@@ -1,3 +1,7 @@
+0.1.4	2026-12-26
+  - Retyped the 7 polygraphic channels (1A-1R through 7A-7R) from EEG to MISC and marked status=bad across the 35/40 *_channels.tsv files containing them (UID=228462)
+  - Added README.md disclosures for sub-01 ses-pre (~87% flat), sub-16 ses-pre (~79% rail swings), the 7 polygraphic channels, and the 6 corrected event times on Zenodo 23639153
+  - Refreshed derivatives/neuralreport/report.html
 0.1.3	2026-12-21
   - Standardized the value-to-trial_type event mapping and documented all event levels
   - Added the neuralreport QC artifacts and removed scheduler-specific summary fields

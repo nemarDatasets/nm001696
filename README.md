@@ -25,8 +25,9 @@ before (ses-pre) and after (ses-post) the rTMS intervention.
 
 The 32-channel recordings contain 25 scalp EEG channels and 7 polygraphic channels
 (1A-1R through 7A-7R). The 25-channel recordings contain the scalp EEG channels only.
-All 32 or 25 channels carry type EEG in each *_channels.tsv file, and the
-corresponding *_eeg.json declares the same count in EEGChannelCount.
+The 25 scalp channels carry type EEG in each *_channels.tsv file. In the 35/40
+recordings containing the 7 polygraphic channels (1A-1R through 7A-7R), those 7
+channels are typed MISC and marked status=bad (mostly mains hum / no usable neural signal).
 The scalp EEG channels use acquisition-reference suffixes (e.g. "EEG Fp1-Cz") reflecting
 the hardware reference electrode at Cz. No spatial re-referencing was applied.
 
